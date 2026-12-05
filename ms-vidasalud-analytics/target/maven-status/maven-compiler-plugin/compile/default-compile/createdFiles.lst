@@ -1,0 +1,13 @@
+cl\duoc\vidasalud\analytics\service\AnalyticsService.class
+cl\duoc\vidasalud\analytics\service\AnalyticsService$Stats.class
+cl\duoc\vidasalud\analytics\security\SecurityConfig.class
+cl\duoc\vidasalud\analytics\listener\AppointmentEventsListener.class
+cl\duoc\vidasalud\analytics\service\AuditService.class
+cl\duoc\vidasalud\analytics\controller\AnalyticsController.class
+cl\duoc\vidasalud\analytics\config\KafkaConsumerConfig.class
+cl\duoc\vidasalud\analytics\dto\AppointmentKafkaEvent.class
+cl\duoc\vidasalud\analytics\dto\ServiceSummary.class
+cl\duoc\vidasalud\analytics\dto\AppointmentAnalyticsEvent.class
+cl\duoc\vidasalud\analytics\model\AppointmentStatus.class
+cl\duoc\vidasalud\analytics\MsVidasaludAnalyticsApplication.class
+cl\duoc\vidasalud\analytics\listener\AppointmentAnalyticsListener.class

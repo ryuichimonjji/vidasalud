@@ -1,0 +1,25 @@
+# PostgreSQL para ms-vidasalud-appointments.
+# En la nube se puede usar esta base en una instancia EC2 o reemplazarla por AWS RDS:
+# en ambos casos el microservicio solo necesita DB_URL, DB_USERNAME y DB_PASSWORD.
+#   docker compose -f docker-compose-postgres.yml up -d
+services:
+  postgres:
+    image: postgres:16
+    container_name: vidasalud-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-vidasalud}
+      POSTGRES_USER: ${DB_USERNAME:-vidasalud}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-vidasalud}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USERNAME:-vidasalud} -d ${DB_NAME:-vidasalud}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres-data:

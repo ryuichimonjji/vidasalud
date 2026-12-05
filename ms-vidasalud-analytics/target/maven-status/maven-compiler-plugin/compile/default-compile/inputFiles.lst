@@ -1,0 +1,12 @@
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\config\KafkaConsumerConfig.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\controller\AnalyticsController.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\dto\AppointmentAnalyticsEvent.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\dto\AppointmentKafkaEvent.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\dto\ServiceSummary.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\listener\AppointmentAnalyticsListener.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\listener\AppointmentEventsListener.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\model\AppointmentStatus.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\MsVidasaludAnalyticsApplication.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\security\SecurityConfig.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\service\AnalyticsService.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-analytics\src\main\java\cl\duoc\vidasalud\analytics\service\AuditService.java

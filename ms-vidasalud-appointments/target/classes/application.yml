@@ -1,0 +1,60 @@
+server:
+  port: 8081
+
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${OIDC_ISSUER_URI:https://login.microsoftonline.com/89fd57c4-d4eb-4f75-967b-9e2df5f4761f/v2.0}
+          audiences: ${OIDC_AUDIENCES:6caa2398-7197-4a38-9f0f-8572f18c58b9,api://6caa2398-7197-4a38-9f0f-8572f18c58b9}
+  application:
+    name: ms-vidasalud-appointments
+  datasource:
+    # Base de datos cloud (PostgreSQL, p. ej. AWS RDS). Configurar con variables de entorno.
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/vidasalud}
+    username: ${DB_USERNAME:vidasalud}
+    password: ${DB_PASSWORD:vidasalud}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 20000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  rabbitmq:
+    host: ${rabbitmq.host}
+    port: ${rabbitmq.port}
+    username: ${rabbitmq.username}
+    password: ${rabbitmq.password}
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092,localhost:9093,localhost:9094}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JacksonJsonSerializer
+      acks: all
+      retries: 3
+      properties:
+        enable.idempotence: true
+        delivery.timeout.ms: 10000
+        spring.json.add.type.headers: false
+
+rabbitmq:
+  exchange: vidasalud.appointments.exchange
+  queue:
+    notify: vidasalud.notify.queue
+  routing-key:
+    created: appointment.created
+    status-changed: appointment.status.changed
+  dlx: vidasalud.appointments.dlx
+  dlq: vidasalud.notify.dlq
+  host: ${RABBITMQ_HOST:ELASTIC_IP_RABBITMQ}
+  port: 5672
+  username: guest
+  password: guest
+
+kafka:
+  topics:
+    events: vidasalud.appointments.events
+    analytics: vidasalud.appointments.analytics

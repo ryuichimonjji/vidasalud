@@ -1,0 +1,6 @@
+cl\duoc\vidasalud\bff\controller\AppointmentBffController.class
+cl\duoc\vidasalud\bff\MsVidasaludBffApplication.class
+cl\duoc\vidasalud\bff\config\SecurityConfig.class
+cl\duoc\vidasalud\bff\controller\GatewayController.class
+cl\duoc\vidasalud\bff\config\BearerTokenForwardingInterceptor.class
+cl\duoc\vidasalud\bff\config\RestTemplateConfig.class

@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ms-vidasalud-bff
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${OIDC_ISSUER_URI:https://login.microsoftonline.com/89fd57c4-d4eb-4f75-967b-9e2df5f4761f/v2.0}
+          audiences:
+            - 6caa2398-7197-4a38-9f0f-8572f18c58b9
+            - api://6caa2398-7197-4a38-9f0f-8572f18c58b9
+
+# URLs de los microservicios internos (en la nube: sobreescribir con variables de entorno)
+appointments:
+  service:
+    url: ${APPOINTMENTS_URL:http://localhost:8081}
+analytics:
+  service:
+    url: ${ANALYTICS_URL:http://localhost:8084}
+kafka-admin:
+  service:
+    url: ${KAFKA_ADMIN_URL:http://localhost:8083}
+rabbitmq-admin:
+  service:
+    url: ${RABBITMQ_ADMIN_URL:http://localhost:8085}
