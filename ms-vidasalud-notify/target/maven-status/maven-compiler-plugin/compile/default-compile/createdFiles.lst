@@ -1,0 +1,10 @@
+cl\duoc\vidasalud\ms_vidasalud_notify\service\NotificationService.class
+cl\duoc\vidasalud\ms_vidasalud_notify\listener\DeadLetterListener.class
+cl\duoc\vidasalud\ms_vidasalud_notify\event\AppointmentEvent.class
+cl\duoc\vidasalud\ms_vidasalud_notify\MsVidasaludNotifyApplication.class
+cl\duoc\vidasalud\ms_vidasalud_notify\config\RabbitMQProperties$RoutingKey.class
+cl\duoc\vidasalud\ms_vidasalud_notify\config\RabbitMQProperties$Queue.class
+cl\duoc\vidasalud\ms_vidasalud_notify\config\RabbitMQConfig.class
+cl\duoc\vidasalud\ms_vidasalud_notify\listener\AppointmentNotificationListener.class
+cl\duoc\vidasalud\ms_vidasalud_notify\model\AppointmentStatus.class
+cl\duoc\vidasalud\ms_vidasalud_notify\config\RabbitMQProperties.class

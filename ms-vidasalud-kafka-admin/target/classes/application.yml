@@ -1,0 +1,19 @@
+server:
+  port: 8083
+
+spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${OIDC_ISSUER_URI:https://login.microsoftonline.com/89fd57c4-d4eb-4f75-967b-9e2df5f4761f/v2.0}
+          audiences: ${OIDC_AUDIENCES:6caa2398-7197-4a38-9f0f-8572f18c58b9,api://6caa2398-7197-4a38-9f0f-8572f18c58b9}
+  application:
+    name: ms-vidasalud-kafka-admin
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092,localhost:9093,localhost:9094}
+    admin:
+      # Si el cluster no responde, las operaciones fallan en 10 s en vez de quedar colgadas
+      properties:
+        request.timeout.ms: 10000
+        default.api.timeout.ms: 10000

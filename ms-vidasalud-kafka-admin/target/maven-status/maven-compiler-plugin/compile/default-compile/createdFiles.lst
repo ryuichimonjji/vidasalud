@@ -1,0 +1,9 @@
+cl\duoc\vidasalud\kafka\admin\dto\TopicRequest.class
+cl\duoc\vidasalud\kafka\admin\MsVidasaludKafkaAdminApplication.class
+cl\duoc\vidasalud\kafka\admin\dto\TopicInfo.class
+cl\duoc\vidasalud\kafka\admin\security\SecurityConfig.class
+cl\duoc\vidasalud\kafka\admin\service\KafkaAdminService.class
+cl\duoc\vidasalud\kafka\admin\dto\TopicUpdateRequest.class
+cl\duoc\vidasalud\kafka\admin\dto\GroupInfo.class
+cl\duoc\vidasalud\kafka\admin\controller\KafkaAdminController.class
+cl\duoc\vidasalud\kafka\admin\config\KafkaTopicsInitializer.class

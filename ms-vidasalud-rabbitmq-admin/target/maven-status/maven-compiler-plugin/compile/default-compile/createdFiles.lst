@@ -1,0 +1,9 @@
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\service\RabbitAdminService.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\controller\RabbitAdminController.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\dto\QueueRequest.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\config\RabbitMQConfig.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\exception\GlobalExceptionHandler.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\dto\BindingRequest.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\dto\ExchangeRequest.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\security\SecurityConfig.class
+cl\duoc\vidasalud\ms_vidasalud_rabbitmq_admin\MsVidasaludRabbitmqAdminApplication.class

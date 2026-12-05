@@ -1,0 +1,8 @@
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\config\RabbitMQConfig.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\config\RabbitMQProperties.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\event\AppointmentEvent.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\listener\AppointmentNotificationListener.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\listener\DeadLetterListener.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\model\AppointmentStatus.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\MsVidasaludNotifyApplication.java
+C:\Users\argo\Downloads\examen cloud\vidasalud\ms-vidasalud-notify\src\main\java\cl\duoc\vidasalud\ms_vidasalud_notify\service\NotificationService.java
